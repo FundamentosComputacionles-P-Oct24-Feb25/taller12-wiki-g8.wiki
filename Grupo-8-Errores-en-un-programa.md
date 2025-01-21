@@ -1,4 +1,4 @@
 Errores en un programa Grupo 8
 Jorge Diaz 
 Carlos Medina
-![image](https://github.com/user-attachments/assets/eafcde99-7a3f-47fb-8b3e-fab0465ed790)
+![Gráfico Cuadro Sinóptico Estilos de Diseño de Interior Orgánico Gris](https://github.com/user-attachments/assets/90cbcba1-0e6a-4cc3-982a-be2ad82634c2)
